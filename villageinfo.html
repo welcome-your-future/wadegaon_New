@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/Navbar.css" />
+    <link rel="stylesheet" href="./styles/Homepage.css" />
+    <link rel="stylesheet" href="./styles/Footer.css" />
+    <link rel="stylesheet" href="./styles/villageinfo.css" />
+    <link rel="stylesheet" href="./styles/PopupLogo.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Your existing HTML content -->
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 top-bar-left">
+            महाराष्ट्र शासन | GOVERNMENT OF MAHARASHTRA
+          </div>
+          <div
+            class="col-md-6 d-flex justify-content-end align-items-center gap-3 flex-wrap top-bar-right"
+          >
+            <span class="email-text">
+              <i class="fas fa-envelope"></i>
+              gpwawdungi1947@gmail.com
+            </span>
+            <div id="google_translate_element"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logo Header -->
+    <div class="logo-header">
+      <div class="container">
+        <div class="d-flex align-items-center">
+          <img
+            src="./Img/main_logo.jpeg"
+            alt="ग्रामपंचायत लोगो"
+            class="logo me-3"
+          />
+          <h2 class="mb-0 marathi-font text-warning">
+            वावडुंगी ग्रामपंचायत 
+          </h2>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark nav-bar">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav nav-main-container">
+            <li class="nav-item">
+              <a class="nav-link active" href="./">
+                <i class="fas fa-home"></i> मुखपृष्ठ
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./members.html">
+                <i class="fas fa-users"></i> पदाधिकारी
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./villageinfo.html">
+                <i class="fas fa-info-circle"></i> गावाची माहिती
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./impnumbers.html">
+                <i class="fas fa-phone-alt"></i> महत्वाचे नंबर
+              </a>
+            </li>
+            <!-- शासकीय योजना Dropdown -->
+            <li class="nav-item dropdown d-flex align-items-center">
+              <a
+                class="nav-link text-white fw-semibold hover-link text-white"
+                href="./fifteen.html"
+              >
+                <i class="fa-solid fa-landmark text-white"></i>
+                शासकीय योजना
+              </a>
+              <a
+                class="nav-link dropdown-toggle text-primary fw-semibold"
+                href="./fifteen.html"
+                id="navbarDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              ></a>
+              <ul class="dropdown-menu dropdown-menu-custom">
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="./fifteen.html"
+                    >१५ वित्त आयोग</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="./jaljeevan.html"
+                    >जल जीवन मिशन</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="./pmyojna.html"
+                    >प्रधान मंत्री आवास योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="./mgandhi.html"
+                    >महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार हमी योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="./tandavasti.html"
+                    >तांडा/वस्ती योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="./scneo.html"
+                    >अनुसूचीत जाती व नवबौध्द विकास</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="./ramaiyojna.html"
+                    >रमाई आवास योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="./shabriyojna.html"
+                    >शबरी आदिवासी घरकुल योजना</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <!-- लाभार्थी रजिस्टर Dropdown -->
+            <li class="nav-item dropdown d-flex align-items-center">
+              <a
+                class="nav-link text-white fw-semibold text-white px-2 hover-link"
+                href="./pmlabh.html"
+              >
+                <i class="fa-solid fa-users-line text-white"></i>
+                लाभार्थी रजिस्टर
+              </a>
+              <a
+                class="nav-link dropdown-toggle text-primary fw-semibold px-1"
+                href="./pmlabh.html"
+                id="navbarDropdown2"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              ></a>
+              <ul class="dropdown-menu dropdown-menu-custom">
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="./pmlabh.html"
+                    >प्रधानमंत्री आवास योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="./shabrilabh.html"
+                    >शबरी आवास योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="./ramailabh.html"
+                    >रमाई आवास योजना</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./services.html">
+                <i class="fas fa-user-check"></i> नागरिकांसाठी सेवा
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./taxcollect.html">
+                <i class="fas fa-money-bill-wave"></i> कर संकलन
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./complaint.html">
+                <i class="fas fa-comments"></i> तक्रार द्या
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+   <!-- Marquee -->
+    <div class="marquee">
+        <div class="container">
+            <marquee behavior="scroll" direction="left">
+                <i class="fas fa-bullhorn me-2" style="color: var(--primary);"></i>
+                ग्रामपंचायत मध्ये स्वच्छता अभियान चालू आहे. सर्व नागरिकांनी सहभागी व्हावे.
+                <span class="mx-3" style="color: var(--primary);">|</span>
+                <i class="fas fa-tint me-2" style="color: var(--primary);"></i>
+                पाणीपट्टी व घरपट्टी वेळेवर भरून सहकार्य करावे.
+            </marquee>
+        </div>
+    </div>
+
+
+    <!-- Main Content Area -->
+    <div class="village-search-container" id="searchContainer">
+      <div class="village-search-box">
+        <div class="village-search-input-group">
+          <i class="fas fa-search village-search-icon"></i>
+          <input
+            type="text"
+            class="village-search-input"
+            placeholder="गावाची माहिती शोधा..."
+            id="searchInput"
+          />
+          <button
+            type="button"
+            class="village-clear-search"
+            id="clearSearch"
+            style="display: none"
+          >
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="village-search-results-dropdown"
+        id="searchResults"
+        style="display: none"
+      >
+        <div class="village-search-results-header">
+          <span id="searchResultsTitle">शोध निकाल: ""</span>
+          <button class="village-close-results" id="closeResults">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+
+        <div class="village-search-results-body">
+          <div class="village-search-results-list" id="searchResultsList">
+            <!-- Results will be populated here -->
+          </div>
+          <div class="village-no-results" id="noResults" style="display: none">
+            <i class="fas fa-search village-no-results-icon"></i>
+            <p id="noResultsText">साठी कोणतेही निकाल सापडले नाहीत</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="village-info-container">
+      <div class="village-info-content">
+        <h1 class="section-title text-center mt-4 mb-3" data-aos="fade-right">
+          🏡 वावडुंगी(स्टेशन) गावाची माहिती
+        </h1>
+
+        <!-- History Section -->
+        <div id="history" class="section card-section container mb-4">
+          <h2 class="section-subtitle mb-3" data-aos="fade-right">
+            📜 गावाचा इतिहास
+          </h2>
+          <div class="history-container">
+            <p data-aos="fade-up">
+              वावडूंगी गावाचा इतिहास जुना आणि समृद्ध आहे. हे गाव सुमारे शंभर वर्षांपूर्वी स्थापन झाल्याचे सांगितले जाते. सुरुवातीच्या काळात गावात केवळ काही कुटुंबे वास्तव्यास होती, ज्यांचा मुख्य व्यवसाय शेती आणि जनावर पालन हा होता. हळूहळू येथे लोकसंख्या वाढत गेली आणि ग्रामपंचायत संस्थेची स्थापना झाली.
+
+ब्रिटिश काळात वावडूंगी परिसरात शेतीप्रधान जीवनशैली होती. गावाच्या परिसरात पाण्याचे चांगले स्रोत असल्याने भात शेती मोठ्या प्रमाणावर केली जात होती. गावातील लोकांनी एकजुटीने अनेक सामाजिक उपक्रम राबवून गावाच्या विकासात मोलाचं योगदान दिलं आहे.
+            </p>
+
+            <p data-aos="fade-up">
+स्वातंत्र्यानंतर ग्रामपंचायत वावडूंगीची औपचारिक स्थापना झाली आणि गावात शाळा, अंगणवाडी, रस्ते, वीजपुरवठा व पाण्याच्या सुविधा हळूहळू वाढू लागल्या.
+
+आज वावडूंगी हे प्रगत, सुशिक्षित आणि एकसंघ गाव म्हणून ओळखले जाते. गावाने पारंपरिक मूल्ये जपत आधुनिकतेकडे वाटचाल केली आहे आणि ग्रामीण विकासाच्या अनेक क्षेत्रात उल्लेखनीय प्रगती साधली आहे.
+            </p>
+            <h2
+              id="local-life"
+              class="section-subtitle mb-3"
+              data-aos="fade-right"
+            >
+              लोकजीवन माहिती
+            </h2>
+            <p data-aos="fade-up">
+              वावडूंगी गावातील लोक साधे, कष्टाळू आणि आपुलकीने वागणारे आहेत. गावात एकोप्याची भावना अतिशय दृढ असून, प्रत्येक ग्रामस्थ गावाच्या प्रगतीसाठी आपले योगदान देण्यास तत्पर असतो. शेती हा येथील प्रमुख व्यवसाय असून, भात, नाचणी, भाजीपाला आणि हंगामी पिकांचे उत्पादन मोठ्या प्रमाणावर घेतले जाते. काही ग्रामस्थ मासेमारी, दुध व्यवसाय, बांधकाम कामे आणि लघुउद्योगांमधूनही आपला उदरनिर्वाह करतात.
+
+येथील महिलांची भूमिका अत्यंत महत्त्वाची आहे. महिला स्वयंसहायता गटांद्वारे गावात बचत, लघुउद्योग आणि सामाजिक कार्यांना चालना मिळाली आहे. शिक्षणाबाबत गावातील लोक जागरूक असून, अनेक विद्यार्थी उच्च शिक्षणासाठी बाहेरील शहरांत शिक्षण घेत आहेत.
+
+सण-उत्सव हे गावाच्या एकतेचे प्रतीक आहेत. गणेशोत्सव, गुढीपाडवा, होळी, नागपंचमी, आणि दिवाळी हे सण मोठ्या उत्साहात साजरे केले जातात. गावात पारंपरिक लोककला, कीर्तन, भजन, दिंडी आणि सांस्कृतिक कार्यक्रमांमधून समाजातील एकात्मता जपली जाते.
+
+गावातील वृद्ध व्यक्ती लोकसंस्कृती आणि परंपरांचा वारसा जपत तरुण पिढीला मार्गदर्शन करतात. गावात सामाजिक सलोखा आणि सौहार्द वातावरण असून, एकमेकांच्या अडचणींना हातभार लावण्याची परंपरा टिकवून ठेवली आहे.
+
+वावडूंगीचं लोकजीवन हे निसर्गाशी जोडलेलं, संस्कारांनी समृद्ध आणि प्रगतीकडे वाटचाल करणाऱ्या ग्रामीण जीवनाचं सुंदर उदाहरण आहे.
+            </p>
+          </div>
+
+          <div class="info-grid my-3">
+            <div data-aos="fade-right">
+              <i class="fas fa-water text-info me-2"></i>
+              पाणीपुरवठा नियमित
+            </div>
+            <div data-aos="fade-right">
+              <i class="fas fa-road text-success me-2"></i>
+              100% काँक्रिटिकृत रस्ते
+            </div>
+            <div data-aos="fade-right">
+              <i class="fas fa-trash text-warning me-2"></i>
+              दैनिक कचरा संकलन
+            </div>
+            <div data-aos="fade-right">
+              <i class="fas fa-users text-info me-2"></i>
+              विविध धर्माचे लोक एकत्र
+            </div>
+          </div>
+        </div>
+
+        <!-- Gram Panchayat Info -->
+        <div id="gram-panchayat" class="section container card-section mb-4">
+          <h2 class="section-subtitle" data-aos="fade-right">
+            ग्रामपंचायतीची सर्वसाधारण माहिती
+          </h2>
+
+          <div class="info-grid">
+            <div data-aos="fade-right" class="info-grid-item">
+              <i class="fas fa-home"></i>
+              <strong>ग्रामपंचायतीचे नाव:</strong>
+              <div class="info-value">वावडूंगी(स्टेशन)</div>
+            </div>
+
+            <div data-aos="fade-right" class="info-grid-item">
+              <i class="fas fa-calendar-alt"></i>
+              <strong>स्थापना वर्ष :</strong>
+              <div class="info-value">1925</div>
+            </div>
+
+            <div data-aos="fade-right" class="info-grid-item">
+              <i class="fas fa-envelope"></i>
+              <strong>Email ID:</strong>
+              <div class="info-value">gpwawdungi1947@gmail.com</div>
+            </div>
+
+            <div data-aos="fade-right" class="info-grid-item">
+              <i class="fas fa-barcode"></i>
+              <strong>सेन्सस कोड:</strong>
+              <div class="info-value">556792</div>
+            </div>
+
+            <div data-aos="fade-right" class="info-grid-item">
+              <i class="fas fa-road"></i>
+              <strong>तालुक्यापासून अंतर:</strong>
+              <div class="info-value">12 कि.मी.</div>
+            </div>
+
+            <div data-aos="fade-right" class="info-grid-item">
+              <i class="fas fa-city"></i>
+              <strong>जिल्हा मुख्यालयापासून अंतर:</strong>
+              <div class="info-value">60 कि.मी.</div>
+            </div>
+
+            <div data-aos="fade-right" class="info-grid-item">
+              <i class="fas fa-store"></i>
+              <strong>स्वस्त धान्य दुकान:</strong>
+              <div class="info-value">1</div>
+            </div>
+
+            <div data-aos="fade-right" class="info-grid-item">
+              <i class="fas fa-school"></i>
+              <strong>प्राथमिक शाळा:</strong>
+              <div class="info-value">1 जिल्हा परिषद शाळा</div>
+            </div>
+
+            <div data-aos="fade-right" class="info-grid-item">
+              <i class="fas fa-baby"></i>
+              <strong>अंगणवाडी केंद्र:</strong>
+              <div class="info-value">2</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Population -->
+        <div id="population" class="section container card-section mb-4">
+          <h3 class="section-subtitle" data-aos="fade-right">लोकसंख्या</h3>
+          <div class="table-responsive">
+            <table class="info-table population-table">
+              <thead data-aos="fade-down">
+                <tr>
+                  <th><i class="fas fa-list"></i> तपशील</th>
+                  <th><i class="fas fa-male text-info"></i> पुरुष</th>
+                  <th><i class="fas fa-female text-pink"></i> स्त्रिया</th>
+                  <th><i class="fas fa-users text-success"></i> एकूण</th>
+                </tr>
+              </thead>
+              <tbody data-aos="fade-up">
+                <tr>
+                  <td>एकुण लोकसंख्या</td>
+                  <td>510</td>
+                  <td>477</td>
+                  <td>987</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      // Initialize AOS
+      document.addEventListener("DOMContentLoaded", function () {
+        if (typeof AOS !== "undefined") {
+          AOS.init({
+            duration: 1000,
+            once: false,
+            easing: "ease-in-out",
+          });
+        }
+
+        // Search data for village information
+        const villageSearchData = [
+          {
+            id: 1,
+            title: "गावाचा इतिहास",
+            category: "इतिहास",
+            description: "वावडूंगी(स्टेशन) गावाचा संपूर्ण इतिहास",
+            keywords: ["इतिहास", "स्थापना", "ऐतिहासिक", "विकास"],
+            link: "#history",
+          },
+          {
+            id: 2,
+            title: "लोकजीवन माहिती",
+            category: "संस्कृती",
+            description: "गावातील लोकजीवन, संस्कृती आणि परंपरा",
+            keywords: ["लोकजीवन", "संस्कृती", "परंपरा", "जीवनशैली"],
+            link: "#local-life",
+          },
+          {
+            id: 3,
+            title: "ग्रामपंचायत माहिती",
+            category: "प्रशासन",
+            description: "ग्रामपंचायतीची सर्वसाधारण माहिती",
+            keywords: ["ग्रामपंचायत", "स्थापना", "ईमेल", "सेन्सस कोड"],
+            link: "#gram-panchayat",
+          },
+          {
+            id: 4,
+            title: "लोकसंख्या",
+            category: "आकडेवारी",
+            description: "गावातील एकूण लोकसंख्या, पुरुष-स्त्री प्रमाण",
+            keywords: ["लोकसंख्या", "पुरुष", "स्त्रिया", "एकूण", "संख्या"],
+            link: "#population",
+          },
+          {
+            id: 5,
+            title: "सुविधा",
+            category: "सुविधा",
+            description: "गावातील विविध सुविधा आणि सार्वजनिक सेवा",
+            keywords: ["सुविधा", "पाणी", "वीज", "रस्ते", "कचरा"],
+            link: "#facilities",
+          },
+        ];
+
+        // DOM Elements
+        const searchInput = document.getElementById("searchInput");
+        const clearSearch = document.getElementById("clearSearch");
+        const searchResults = document.getElementById("searchResults");
+        const searchResultsList = document.getElementById("searchResultsList");
+        const noResults = document.getElementById("noResults");
+        const noResultsText = document.getElementById("noResultsText");
+        const searchResultsTitle =
+          document.getElementById("searchResultsTitle");
+        const closeResults = document.getElementById("closeResults");
+        const searchContainer = document.getElementById("searchContainer");
+
+        // Search functionality
+        function handleSearch(e) {
+          const searchTerm = e.target.value;
+
+          if (searchTerm.trim() === "") {
+            searchResults.style.display = "none";
+            clearSearch.style.display = "none";
+            return;
+          }
+
+          clearSearch.style.display = "block";
+
+          const results = villageSearchData.filter(
+            (item) =>
+              item.keywords?.some((keyword) =>
+                keyword.toLowerCase().includes(searchTerm.toLowerCase())
+              ) ||
+              item.title?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+              item.category?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+              item.description?.toLowerCase().includes(searchTerm.toLowerCase())
+          );
+
+          searchResultsTitle.textContent = `शोध निकाल: "${searchTerm}"`;
+
+          if (results.length > 0) {
+            searchResultsList.innerHTML = "";
+            results.slice(0, 8).forEach((result) => {
+              const resultElement = document.createElement("div");
+              resultElement.className = "village-search-result-item";
+              resultElement.innerHTML = `
+                            <div class="village-result-content">
+                                <div class="village-result-header">
+                                    <h6 class="village-result-title">${result.title}</h6>
+                                    <span class="village-result-category">${result.category}</span>
+                                </div>
+                                <p class="village-result-description">${result.description}</p>
+                            </div>
+                            <i class="fas fa-chevron-right village-result-arrow"></i>
+                        `;
+              resultElement.addEventListener("click", () =>
+                handleResultClick(result)
+              );
+              searchResultsList.appendChild(resultElement);
+            });
+            searchResults.style.display = "block";
+            noResults.style.display = "none";
+          } else {
+            searchResults.style.display = "block";
+            noResults.style.display = "block";
+            noResultsText.textContent = `'${searchTerm}' साठी कोणतेही निकाल सापडले नाहीत`;
+          }
+        }
+
+        function handleResultClick(result) {
+          searchResults.style.display = "none";
+          searchInput.value = "";
+          clearSearch.style.display = "none";
+
+          if (result.link) {
+            const element = document.querySelector(result.link);
+            if (element) {
+              element.scrollIntoView({ behavior: "smooth" });
+            }
+          }
+        }
+
+        function clearSearchInput() {
+          searchInput.value = "";
+          searchResults.style.display = "none";
+          clearSearch.style.display = "none";
+        }
+
+        function closeResultsPanel() {
+          searchResults.style.display = "none";
+        }
+
+        // Close dropdown when clicking outside
+        function handleClickOutside(event) {
+          if (searchContainer && !searchContainer.contains(event.target)) {
+            searchResults.style.display = "none";
+          }
+        }
+
+        // Event listeners
+        searchInput.addEventListener("input", handleSearch);
+        searchInput.addEventListener("focus", function () {
+          if (searchInput.value.trim() !== "") {
+            searchResults.style.display = "block";
+          }
+        });
+        clearSearch.addEventListener("click", clearSearchInput);
+        closeResults.addEventListener("click", closeResultsPanel);
+        document.addEventListener("mousedown", handleClickOutside);
+      });
+    </script>
+
+    <!-- Footer -->
+    <footer class="footer pt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <h5 class="footer-title" data-aos="fade-right">
+              ग्रामपंचायतीची सर्वसाधारण माहिती
+            </h5>
+            <p data-aos="fade-right">
+              ग्रामपंचायतीचे नाव : वावडुंगी ग्रामपंचायत  <br />
+              स्थापना : 02 ऑक्टोबर 1959 <br />
+              Email ID: gpwawdungi1947@gmail.com <br />
+              सेन्सस कोड : 549703 <br />
+              तालुक्यापासून अंतर : 10-12 कि.मी. <br />
+              जिल्हा मुख्यालयापासून अंतर : 90 कि.मी.
+            </p>
+
+            <div class="social-links">
+              <a
+                href="https://www.facebook.com/grampanchayt.karyalay.Wavdungi.station?rdid=Epd84rOH7LNX90Mh&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F15okEv1vHe%2F#"
+                target="_blank"
+                class="facebook"
+                data-aos="fade-right"
+                title="Facebook"
+              >
+                <i class="fab fa-facebook-f" data-aos="fade-right"></i>
+              </a>
+              <a
+                href="https://chat.whatsapp.com/CRiDcV6irtIDIGq2S96yHA"
+                target="_blank"
+                class="whatsapp"
+                data-aos="fade-right"
+                title="Whatsapp"
+              >
+                <i class="fab fa-whatsapp" data-aos="fade-right"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/gpWavdungista/?igsh=MXJvaXJjNHZ5N2poMw%3D%3D#"
+                target="_blank"
+                class="instagram"
+                data-aos="fade-right"
+                title="Instagram"
+              >
+                <i class="fab fa-instagram" data-aos="fade-right"></i>
+              </a>
+              <a
+                href="#"
+                target="_blank"
+                class="youtube"
+                data-aos="fade-right"
+                title="YouTube"
+              >
+                <i class="fab fa-youtube" data-aos="fade-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <h5 class="footer-title" data-aos="fade-right">द्रुत लिंक</h5>
+            <div class="quick-links">
+              <a href="./" data-aos="fade-right"> मुख्य पृष्ठ </a>
+              <a href="./villageinfo.html" data-aos="fade-right">
+                ग्रामपंचायती विषयी
+              </a>
+              <a href="./villageinfo.html" data-aos="fade-right">
+                आर्थिक माहिती
+              </a>
+              <a href="./fifteen.html" data-aos="fade-right"> योजना व कामे </a>
+              <a href="./services.html" data-aos="fade-right"> ऑनलाइन सेवा </a>
+              <a href="./#gallery" data-aos="fade-right"> गॅलरी </a>
+              <a href="./impnumbers.html" data-aos="fade-right"> संपर्क </a>
+              <a href="./sitemap.html" data-aos="fade-right"> 🌐 साईटमॅप </a>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <h5 class="footer-title" data-aos="fade-right">संपर्क</h5>
+            <div class="contact-info">
+              <p data-aos="fade-left">
+                <i class="fas fa-map-marker-alt"></i>
+                वावडुंगी ,
+                  <br />
+                  ता.मुरुड , जि. रायगड 
+                  <br />
+              </p>
+              <p data-aos="fade-left">
+                <i class="fas fa-phone-alt"></i>
+                <span>+९१ 8329806383</span>
+              </p>
+              <p data-aos="fade-left">
+                <i class="fas fa-envelope"></i>
+                <span>gpwawdungi1947@gmail.com</span>
+              </p>
+              <p data-aos="fade-left">
+                <i class="fas fa-clock"></i>
+                <span>सोम-शनि: ९:०० AM - ५:०० PM</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="copyright text-center mt-4">
+        <div class="container">
+          <p class="mb-2" data-aos="fade-up">
+            © २०२५ वावडुंगी  ग्रामपंचायत. सर्व हक्क राखीव.
+          </p>
+          <p class="mb-2">
+            <span class="visitor-count">
+              <i class="fas fa-eye me-1"></i>
+              <span id="visitorCounter">१२,८९६</span> भेटी
+            </span>
+          </p>
+          <p class="mb-0">
+            Design & Developed By
+            <a href="#" class="developer-link">KUMIRADI INFOTECH </a>
+            [7507962607]
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Accessibility Button -->
+    <button
+      class="accessibility-btn"
+      onclick="toggleAccessibility()"
+      title="Accessibility Options"
+    >
+      <i class="fas fa-universal-access"></i>
+    </button>
+
+    <!-- Accessibility Panel -->
+    <div id="accessibility-panel">
+      <div class="panel-header">
+        <h6>Accessibility Options</h6>
+        <button class="close-panel" onclick="toggleAccessibility()">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="accessibility-option">
+        <button class="font-size-btn" onclick="increaseFontSize()">
+          <i class="fas fa-text-height"></i> Increase Text Size
+        </button>
+      </div>
+      <div class="accessibility-option">
+        <button class="font-size-btn" onclick="decreaseFontSize()">
+          <i class="fas fa-text-width"></i> Decrease Text Size
+        </button>
+      </div>
+      <div class="accessibility-option">
+        <button class="contrast-btn" onclick="toggleHighContrast()">
+          <i class="fas fa-adjust"></i> High Contrast
+        </button>
+      </div>
+      <div class="accessibility-option">
+        <button class="font-size-btn" onclick="readAloud()">
+          <i class="fas fa-volume-up"></i> Read Aloud
+        </button>
+      </div>
+      <div class="accessibility-option">
+        <button class="font-size-btn" onclick="stopReading()">
+          <i class="fas fa-stop"></i> Stop Reading
+        </button>
+      </div>
+      <div class="accessibility-option">
+        <button class="reset-btn" onclick="resetAccessibility()">
+          <i class="fas fa-redo"></i> Reset All
+        </button>
+      </div>
+    </div>
+
+    <!-- Add Required Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+      // Initialize AOS
+      document.addEventListener("DOMContentLoaded", function () {
+        if (typeof AOS !== "undefined") {
+          AOS.init({
+            duration: 1000,
+            once: true,
+            easing: "ease-in-out",
+          });
+        }
+      });
+
+      // Accessibility Functions
+      let currentFontSize = 100;
+      let isHighContrast = false;
+      let speech = null;
+
+      function toggleAccessibility() {
+        const panel = document.getElementById("accessibility-panel");
+        if (panel.style.display === "none" || panel.style.display === "") {
+          panel.style.display = "block";
+        } else {
+          panel.style.display = "none";
+        }
+      }
+
+      function increaseFontSize() {
+        currentFontSize += 10;
+        if (currentFontSize > 150) currentFontSize = 150;
+        document.body.style.fontSize = currentFontSize + "%";
+      }
+
+      function decreaseFontSize() {
+        currentFontSize -= 10;
+        if (currentFontSize < 80) currentFontSize = 80;
+        document.body.style.fontSize = currentFontSize + "%";
+      }
+
+      function toggleHighContrast() {
+        isHighContrast = !isHighContrast;
+        if (isHighContrast) {
+          document.body.style.filter = "contrast(150%) brightness(110%)";
+        } else {
+          document.body.style.filter = "none";
+        }
+      }
+
+      function readAloud() {
+        if ("speechSynthesis" in window) {
+          // Stop any ongoing speech
+          window.speechSynthesis.cancel();
+
+          // Get page content (simplified for demo)
+          const content = document.body.innerText;
+
+          // Create and configure speech
+          const utterance = new SpeechSynthesisUtterance(content);
+          utterance.rate = 0.9;
+          utterance.pitch = 1;
+          utterance.volume = 0.8;
+
+          // Speak the text
+          window.speechSynthesis.speak(utterance);
+          speech = utterance;
+        } else {
+          alert("Sorry, your browser does not support text-to-speech.");
+        }
+      }
+
+      function stopReading() {
+        if ("speechSynthesis" in window) {
+          window.speechSynthesis.cancel();
+        }
+      }
+
+      function resetAccessibility() {
+        currentFontSize = 100;
+        isHighContrast = false;
+        document.body.style.fontSize = "100%";
+        document.body.style.filter = "none";
+        document.body.classList.remove("dark-mode");
+        stopReading();
+      }
+
+      // Close panel when clicking outside
+      document.addEventListener("click", function (event) {
+        const panel = document.getElementById("accessibility-panel");
+        const button = document.querySelector(".accessibility-btn");
+
+        if (
+          panel.style.display === "block" &&
+          !panel.contains(event.target) &&
+          !button.contains(event.target)
+        ) {
+          panel.style.display = "none";
+        }
+      });
+
+      // Simple visitor counter
+      let visitorCount = 12896;
+      function updateVisitorCounter() {
+        visitorCount++;
+        document.getElementById("visitorCounter").textContent =
+          visitorCount.toLocaleString("mr-IN");
+      }
+
+      // Update counter on page load
+      updateVisitorCounter();
+    </script>
+    <div id="popupOverlay" class="popup-overlay" style="display: none">
+      <div class="popup-content">
+        <button class="close-btn" id="closePopup">&times;</button>
+        <img src="./Img/popup.jpeg" alt="Popup" class="popup-image" />
+      </div>
+    </div>
+
+    <script>
+      // Add this script to each HTML page
+      document.addEventListener("DOMContentLoaded", function () {
+        const popupOverlay = document.getElementById("popupOverlay");
+        const closePopup = document.getElementById("closePopup");
+
+        // Check if page was reloaded or it's first visit
+        const isReloaded = performance.navigation.type === 1;
+        const hasSeenPopup = sessionStorage.getItem("hasSeenPopup");
+
+        // Show popup on first visit OR page reload
+        if (!hasSeenPopup || isReloaded) {
+          popupOverlay.style.display = "flex";
+          sessionStorage.setItem("hasSeenPopup", "true");
+        }
+
+        closePopup.addEventListener("click", function () {
+          popupOverlay.style.display = "none";
+        });
+
+        popupOverlay.addEventListener("click", function (e) {
+          if (e.target === popupOverlay) {
+            popupOverlay.style.display = "none";
+          }
+        });
+
+        // Close with Escape key
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && popupOverlay.style.display === "flex") {
+            popupOverlay.style.display = "none";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
